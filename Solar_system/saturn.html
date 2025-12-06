@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" style="
+--g1: #655f45; 
+--g2: #d8ae6d;
+--g3: #ffe1ab;
+--g4: #dbb57c;
+">
+<head>
+  <meta charset="UTF-8">
+  <title>Saturn Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <base href="Pictures_solar_system/">
+  <link rel="icon" href="Icon_system_solar/saturn.png" type="image/png">
+  <script src="https://unpkg.com/image-map-resizer@1.0.10/js/imageMapResizer.min.js">
+  </script>
+</head>
+<body>
+
+  <header class="aurora-input">
+    <h1>Explore SATURN with NASA Eyes</h1>
+  </header>
+
+  <nav class="planet-nav">
+    <a href="../map_project.html" class="aurora-button">Solar System</a>
+    <a href="../sun.html" class="aurora-button">Sun</a>
+    <a href="../mercury.html" class="aurora-button">Mercury</a>
+    <a href="../venus.html" class="aurora-button">Venus</a>
+    <a href="../earth.html" class="aurora-button">Earth</a>
+    <a href="../mars.html" class="aurora-button">Mars</a>
+    <a href="../jupiter.html" class="aurora-button">Jupiter</a>
+    <a href="../saturn.html" class="aurora-button">Saturn</a>
+    <a href="../uranus.html" class="aurora-button">Uranus</a>
+    <a href="../neptune.html" class="aurora-button">Neptune</a>
+    <a href="../pluto.html" class="aurora-button">Pluto</a>
+  </nav>
+
+  <aside class="sidebar"> 
+    <iframe 
+    src="https://eyes.nasa.gov/apps/solar-system/#/saturn"
+    allowfullscreen
+    id="nasaIframe"
+    >NASA no longer approves viewing in this format...</iframe>
+    <button onclick="loadPlanet('')" class="aurora-button">Solar System</button>
+    <button onclick="loadPlanet('sun')" class="aurora-button">Sun</button>
+    <button onclick="loadPlanet('mercury')" class="aurora-button">Mercury</button>
+    <button onclick="loadPlanet('venus')" class="aurora-button">Venus</button>
+    <button onclick="loadPlanet('earth')" class="aurora-button">Earth</button>
+    <button onclick="loadPlanet('mars')" class="aurora-button">Mars</button>
+    <button onclick="loadPlanet('jupiter')" class="aurora-button">Jupiter</button>
+    <button onclick="loadPlanet('saturn')" class="aurora-button">Saturn</button>
+    <button onclick="loadPlanet('uranus')" class="aurora-button">Uranus</button>
+    <button onclick="loadPlanet('neptune')" class="aurora-button">Neptun</button>
+    <button onclick="loadPlanet('134340_pluto')" class="aurora-button">Pluto</button>
+  </aside>
+
+  <hr class="aurora-label">
+
+  <section>
+    <article class="image-text-row">
+      <section>
+        <img src="jupiter_HD.png" alt="jupiter" usemap="#planetmap" style="width: 900px">
+        <map name="planetmap">
+          <area shape="circle" coords="100, 200, 50" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="215, 255, 15" alt="Venus" href="../venus.html">
+          <area shape="circle" coords="570, 270, 80" alt="Mars" href="../mars.html">
+          <area shape="circle" coords="530, 205, 215" alt="Saturn"href="../saturn.html">
+          <area shape="circle" coords="400, 100, 90" alt="Earth" href="../earth.html">
+        </map>
+      </section>
+      <section class="image-side-content">
+        <h2>
+          The Rotation of Saturn
+        </h2>
+        <p>
+          Saturn orbits the Sun at a distance of 9.59 AU (1,434 million km), with an orbital period of 29.45 years. The average distance between Saturn and the Sun is over 1.4 billion kilometers (9 AU). With an average orbital speed of 9.68 km/s, it takes Saturn 10,759 Earth days (or about 29+1⁄2 years) to finish one revolution around the Sun.
+        </p>
+        <p>
+          As a consequence, it forms a near 5:2 mean-motion resonance with Jupiter. The elliptical orbit of Saturn is inclined 2.48° relative to the orbital plane of the Earth. The perihelion and aphelion distances are, respectively, 9.195 and 9.957 AU, on average.
+        </p>
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section class="image-side-content">
+        <h2>About Saturn</h2>
+        <p>
+          Saturn is the sixth planet from the Sun and the second largest in the Solar System, after Jupiter. It is a gas giant, with an average radius of about 9 times that of Earth. 
+        </p>
+        <p>
+          It has an eighth the average density of Earth, but is over 95 times more massive. Even though Saturn is almost as big as Jupiter, Saturn has less than a third its mass. The planet has a bright and extensive system of rings, composed mainly of ice particles, with a smaller amount of rocky debris and dust. 
+        </p>
+        <p>
+          At least 274 moons orbit the planet, of which 63 are officially named; these do not include the hundreds of moonlets in the rings. Titan, Saturn's largest moon and the second largest in the Solar System, is larger (but less massive) than the planet Mercury and is the only moon in the Solar System that has a substantial atmosphere.
+        </p>
+        <h3>Properties</h3>
+        <ul>
+          <li>Diameter: ~120,536 km</li>
+          <li>Mass: ~95.16 times Earth</li>
+          <li>Temperature: ~-185°C (surface)</li>
+        </ul>
+      </section>
+      <section>
+        <img src="saturn_storm.jpg" alt="The visible features on Saturn rotate at different rates depending on latitude and regions" style="width:900px">
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section>
+        <img src="saturn_diagram.svg.png" alt="Internal structure of Saturn, despite consisting mostly of hydrogen and helium" style="width: 900px">
+      </section>
+      <section  class="image-side-content">
+        <h2>Planetary rings</h2>
+        <p>
+          Saturn has the most extensive and complex ring system of any planet in the Solar System. The rings consist of particles in orbit around the planet and are made almost entirely of water ice, with a trace component of rocky material. Particles range from micrometers to meters in size.
+        </p>
+        <p>
+          There is no consensus as to what mechanism facilitated their formation: while investigations using theoretical models suggested they formed early in the Solar System's existence, newer data from Cassini suggests a more recent date of formation.
+        </p>
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section class="image-side-content">
+        <h2>Characteristics</h2>
+        <p>
+          Saturn's interior is composed of a rocky core, surrounded by a deep layer of metallic hydrogen, an intermediate layer of liquid hydrogen and liquid helium, and an outer layer of gas. Saturn has a pale yellow hue, due to ammonia crystals in its upper atmosphere. 
+        </p>
+        <p>
+          An electrical current in the metallic hydrogen layer gives rise to Saturn's planetary magnetic field, which is weaker than Earth's, but has a magnetic moment 580 times that of Earth because of Saturn's greater size. Saturn's magnetic field strength is about a twentieth that of Jupiter. 
+        </p>
+        <p>
+          The outer atmosphere is generally bland and lacking in contrast, although long-lived features can appear. Wind speeds on Saturn can reach 1,800 kilometres per hour (1,100 miles per hour).
+        </p>
+      </section>
+      <section>
+        <img src="solar_system.png" alt="solar_system" usemap="#system-solar-map" style="width: 900px">
+        <map name="system-solar-map">
+          <area shape="circle" coords="315, 220, 75" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="160, 285, 20" alt="Mercury"href="../mercury.html">
+          <area shape="circle" coords="525, 190, 25" alt="Venus" href="../venus.html">
+          <area shape="circle" coords="204, 365, 30" alt="Earth" href="../earth.html"> 
+          <area shape="circle" coords="562, 102, 20" alt="Mars" href="../mars.html">
+          <area shape="circle" coords="503, 390, 52" alt="Jupiter"href="../jupiter.html">
+          <area shape="circle" coords="88, 224, 40" alt="Saturn"href="../saturn.html">
+          <area shape="circle" coords="234, 153, 20" alt="Uranus"href="../uranus.html">
+          <area shape="circle" coords="459, 70, 20" alt="Neptun"href="../neptun.html">
+          <area shape="circle" coords="357, 92, 10" alt="Pluto"href="../pluto.html">
+        </map>
+      </section>
+    </article>
+
+  </section>
+
+  <footer class="system-footer">
+    <p>
+      Copyright © N.A.S.A. (National Aeronautics and Space Administration)
+    </p>
+    <p>
+      Created by Alin Rosca © 2025
+    </p>
+  </footer>
+
+  <script>
+    function loadPlanet(planet) {
+      const iframe = document.getElementById("nasaIframe");
+      iframe.src = `https://eyes.nasa.gov/apps/solar-system/#/${planet}?embed=true`;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      imageMapResize();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" style="
+--g1: #000814; 
+--g2: #0b3d91;
+--g3: #1e90ff;
+--g4: #2e8b57;
+">
+<head>
+  <meta charset="UTF-8">
+  <title>Earth Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <base href="Pictures_solar_system/">
+  <link rel="icon" href="Icon_system_solar/earth.png" type="image/png">
+  <script src="https://unpkg.com/image-map-resizer@1.0.10/js/imageMapResizer.min.js">
+  </script>
+</head>
+<body>
+
+  <header class="aurora-input">
+    <h1>Explore EARTH with NASA Eyes</h1>
+  </header>
+
+  <nav class="planet-nav">
+    <a href="../map_project.html" class="aurora-button">Solar System</a>
+    <a href="../sun.html" class="aurora-button">Sun</a>
+    <a href="../mercury.html" class="aurora-button">Mercury</a>
+    <a href="../venus.html" class="aurora-button">Venus</a>
+    <a href="../earth.html" class="aurora-button">Earth</a>
+    <a href="../mars.html" class="aurora-button">Mars</a>
+    <a href="../jupiter.html" class="aurora-button">Jupiter</a>
+    <a href="../saturn.html" class="aurora-button">Saturn</a>
+    <a href="../uranus.html" class="aurora-button">Uranus</a>
+    <a href="../neptune.html" class="aurora-button">Neptune</a>
+    <a href="../pluto.html" class="aurora-button">Pluto</a>
+  </nav>
+
+  <aside class="sidebar"> 
+    <iframe 
+    src="https://eyes.nasa.gov/apps/solar-system/#/earth"
+    allowfullscreen
+    id="nasaIframe"
+    >NASA no longer approves viewing in this format...</iframe>
+    <button onclick="loadPlanet('')" class="aurora-button">Solar System</button>
+    <button onclick="loadPlanet('sun')" class="aurora-button">Sun</button>
+    <button onclick="loadPlanet('mercury')" class="aurora-button">Mercury</button>
+    <button onclick="loadPlanet('venus')" class="aurora-button">Venus</button>
+    <button onclick="loadPlanet('earth')" class="aurora-button">Earth</button>
+    <button onclick="loadPlanet('mars')" class="aurora-button">Mars</button>
+    <button onclick="loadPlanet('jupiter')" class="aurora-button">Jupiter</button>
+    <button onclick="loadPlanet('saturn')" class="aurora-button">Saturn</button>
+    <button onclick="loadPlanet('uranus')" class="aurora-button">Uranus</button>
+    <button onclick="loadPlanet('neptune')" class="aurora-button">Neptun</button>
+    <button onclick="loadPlanet('134340_pluto')" class="aurora-button">Pluto</button>
+  </aside>
+
+  <hr class="aurora-label">
+
+  <section>
+    <article class="image-text-row">
+      <section>
+        <img src="earth.jpg" alt="Most of Earth's land is at least somewhat humid and covered by vegetation" style="width: 900px">
+      </section>
+      <section class="image-side-content">
+        <h2>
+          The Rotation of the Earth
+        </h2>
+        <p>
+          Earth's rotation period relative to the Sun—its mean solar day—is 86,400 seconds of mean solar time (86,400.0025 SI seconds). Because Earth's solar day is now slightly longer than it was during the 19th century due to tidal deceleration, each day varies between 0 and 2 ms longer than the mean solar day.
+        </p>
+        <p>
+          Earth's rotation period relative to the fixed stars, called its stellar day by the International Earth Rotation and Reference Systems Service (IERS), is 86,164.0989 seconds of mean solar time (UT1), or 23h 56m 4.0989s.
+        </p>
+        <p>
+          Earth's rotation period relative to the precessing or moving mean March equinox (when the Sun is at 90° on the equator), is 86,164.0905 seconds of mean solar time (UT1) (23h 56m 4.0905s). 
+        </p>
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section class="image-side-content">
+        <h2>About Earth</h2>
+        <p>
+          Earth is the third planet from the Sun and the only astronomical object known to harbor life. This is enabled by Earth being an ocean world, the only one in the Solar System sustaining liquid surface water.
+        </p>
+        <h3>Properties</h3>
+        <ul>
+          <li>Diameter: ~12,742 km</li>
+          <li>Mass: 5.972168 × 10<sup>22</sup> kg</li>
+          <li>Temperature:</li>
+          <ul>
+            <li>min: -89.2°C (surface)</li>
+            <li>max: 56.7°C (surface)</li>
+          </ul>
+        </ul>
+      </section>
+      <section>
+        <img src="earth-inner.jpg" alt="The Earth moves far: New study shows Earth's inner core oscillates" style="width: 900px">
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section>
+        <img src="jupiter_HD.png" alt="Earth in the Solar System rotating around sun" usemap="#planetmap" style="width: 900px">
+        <map name="planetmap">
+          <area shape="circle" coords="100, 200, 50" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="215, 255, 15" alt="Venus" href="../venus.html">
+          <area shape="circle" coords="570, 270, 80" alt="Mars" href="../mars.html">
+          <area shape="circle" coords="530, 205, 215" alt="Saturn"href="../saturn.html">
+          <area shape="circle" coords="400, 100, 90" alt="Earth" href="../earth.html">
+        </map>
+      </section>
+      <section class="image-side-content">
+        <h2>Characteristics</h2>
+        <p>
+          Earth has a rounded shape, through hydrostatic equilibrium, with an average diameter of 12,742 kilometres (7,918 mi), making it the fifth largest planetary sized and largest terrestrial object of the Solar System.
+        </p>
+        <p>
+          Due to Earth's rotation it has the shape of an ellipsoid, bulging at its equator; its diameter is 43 kilometres (27 mi) longer there than at its poles. Earth's shape also has local topographic variations; the largest local variations, like the Mariana Trench (10,925 metres or 35,843 feet below local sea level), shortens Earth's average radius by 0.17% and Mount Everest (8,848 metres or 29,029 feet above local sea level) lengthens it by 0.14%.
+        </p>
+      </section>
+    </article>
+
+  </section>
+
+  <footer class="system-footer">
+    <p>
+      Copyright © N.A.S.A. (National Aeronautics and Space Administration)
+    </p>
+    <p>
+      Created by Alin Rosca © 2025
+    </p>
+  </footer>
+
+  <script>
+    function loadPlanet(planet) {
+      const iframe = document.getElementById("nasaIframe");
+      iframe.src = `https://eyes.nasa.gov/apps/solar-system/#/${planet}?embed=true`;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      imageMapResize();
+    });
+  </script>
+
+</body>
+</html>

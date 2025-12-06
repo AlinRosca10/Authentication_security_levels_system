@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" style="
+--g1: #451804; 
+--g2: #c1440e;
+--g3: #e77d11;
+--g4: #fda600;
+">
+<head>
+  <meta charset="UTF-8">
+  <title>Mars Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <base href="Pictures_solar_system/">
+  <link rel="icon" href="Icon_system_solar/mars.png" type="image/png">
+  <script src="https://unpkg.com/image-map-resizer@1.0.10/js/imageMapResizer.min.js">
+  </script>
+</head>
+<body>
+
+  <header class="aurora-input">
+    <h1>Explore MARS with NASA Eyes</h1>
+  </header>
+
+  <nav class="planet-nav">
+    <a href="../map_project.html" class="aurora-button">Solar System</a>
+    <a href="../sun.html" class="aurora-button">Sun</a>
+    <a href="../mercury.html" class="aurora-button">Mercury</a>
+    <a href="../venus.html" class="aurora-button">Venus</a>
+    <a href="../earth.html" class="aurora-button">Earth</a>
+    <a href="../mars.html" class="aurora-button">Mars</a>
+    <a href="../jupiter.html" class="aurora-button">Jupiter</a>
+    <a href="../saturn.html" class="aurora-button">Saturn</a>
+    <a href="../uranus.html" class="aurora-button">Uranus</a>
+    <a href="../neptune.html" class="aurora-button">Neptune</a>
+    <a href="../pluto.html" class="aurora-button">Pluto</a>
+  </nav>
+
+  <aside class="sidebar"> 
+    <iframe 
+    src="https://eyes.nasa.gov/apps/solar-system/#/mars"
+    allowfullscreen
+    id="nasaIframe"
+    >NASA no longer approves viewing in this format...</iframe>
+    <button onclick="loadPlanet('')" class="aurora-button">Solar System</button>
+    <button onclick="loadPlanet('sun')" class="aurora-button">Sun</button>
+    <button onclick="loadPlanet('mercury')" class="aurora-button">Mercury</button>
+    <button onclick="loadPlanet('venus')" class="aurora-button">Venus</button>
+    <button onclick="loadPlanet('earth')" class="aurora-button">Earth</button>
+    <button onclick="loadPlanet('mars')" class="aurora-button">Mars</button>
+    <button onclick="loadPlanet('jupiter')" class="aurora-button">Jupiter</button>
+    <button onclick="loadPlanet('saturn')" class="aurora-button">Saturn</button>
+    <button onclick="loadPlanet('uranus')" class="aurora-button">Uranus</button>
+    <button onclick="loadPlanet('neptune')" class="aurora-button">Neptun</button>
+    <button onclick="loadPlanet('134340_pluto')" class="aurora-button">Pluto</button>
+  </aside>
+
+  <hr class="aurora-label">
+
+  <section>
+    <article class="image-text-row">
+      <section>
+        <img src="jupiter_HD.png" alt="jupiter" usemap="#planetmap" style="width: 900px">
+        <map name="planetmap">
+          <area shape="circle" coords="100, 200, 50" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="215, 255, 15" alt="Venus" href="../venus.html">
+          <area shape="circle" coords="570, 270, 80" alt="Mars" href="../mars.html">
+          <area shape="circle" coords="530, 205, 215" alt="Saturn"href="../saturn.html">
+          <area shape="circle" coords="400, 100, 90" alt="Earth" href="../earth.html">
+        </map>
+      </section>
+      <section class="image-side-content">
+        <h2>
+          The Rotation of Mars
+        </h2>
+        <p>
+          Mars's average distance from the Sun is roughly 230 million km (143 million mi), and its orbital period is 687 (Earth) days. The solar day (or sol) on Mars is only slightly longer than an Earth day: 24 hours, 39 minutes, and 35.244 seconds. 
+        </p>
+        <p>
+          A Martian year is equal to 1.8809 Earth years, or 1 year, 320 days, and 18.2 hours. The gravitational potential difference and thus the delta-v needed to transfer between Mars and Earth is the second lowest for Earth. 
+        </p>
+        <p>
+          The axial tilt of Mars is 25.19° relative to its orbital plane, which is similar to the axial tilt of Earth.
+        </p>
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section class="image-side-content">
+        <h2>About Mars</h2>
+        <p>
+          The most abundant elements in the Martian crust are silicon, oxygen, iron, magnesium, aluminium, calcium, and potassium.Beneath the crust is a silicate mantle responsible for many of the tectonic and volcanic features on the planet's surface.
+        </p>
+        <p>
+          The upper Martian mantle is a low-velocity zone, where the velocity of seismic waves is lower than surrounding depth intervals. The mantle appears to be rigid down to the depth of about 250 km, giving Mars a very thick lithosphere compared to Earth.
+        </p>
+        <h3>Properties</h3>
+        <ul>
+          <li>Diameter: ~6,679 km</li>
+          <li>Mass: ~0,107 times Earth</li>
+          <li>Temperature:</li>
+          <ul>
+            <li>min: -110°C (surface)</li>
+            <li>max: 35°C (surface)</li>
+          </ul>
+        </ul>
+      </section>
+      <section>
+        <img src="mars_internal_structure_(2024).svg.png" alt="Internal structure of Mars is differentiated into a dense metallic core overlaid by less dense rocky layers">
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section>
+        <img src="solar_system.png" alt="solar_system" usemap="#system-solar-map" style="width: 900px">
+        <map name="system-solar-map">
+          <area shape="circle" coords="315, 220, 75" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="160, 285, 20" alt="Mercury"href="../mercury.html">
+          <area shape="circle" coords="525, 190, 25" alt="Venus" href="../venus.html">
+          <area shape="circle" coords="204, 365, 30" alt="Earth" href="../earth.html"> 
+          <area shape="circle" coords="562, 102, 20" alt="Mars" href="../mars.html">
+          <area shape="circle" coords="503, 390, 52" alt="Jupiter"href="../jupiter.html">
+          <area shape="circle" coords="88, 224, 40" alt="Saturn"href="../saturn.html">
+          <area shape="circle" coords="234, 153, 20" alt="Uranus"href="../uranus.html">
+          <area shape="circle" coords="459, 70, 20" alt="Neptun"href="../neptun.html">
+          <area shape="circle" coords="357, 92, 10" alt="Pluto"href="../pluto.html">
+        </map>
+      </section>
+      <section class="image-side-content">
+        <h2>Characteristics</h2>
+        <p>
+          Mars is approximately half the diameter of Earth or twice that of the Moon, with a surface area only slightly less than the total area of Earth's dry land. Mars is less dense than Earth, having about 15% of Earth's volume and 11% of Earth's mass, resulting in about 38% of Earth's surface gravity. 
+        </p>
+        <p>
+          Mars is the only presently known example of a desert planet, a rocky planet with a surface akin to that of Earth's deserts. The red-orange appearance of the Martian surface is caused by iron(III) oxide (nanophase Fe2O3) and the iron(III) oxide-hydroxide mineral goethite.
+        </p>
+        <p>
+         The Martian surface is primarily composed of tholeiitic basalt, although parts are more silica-rich than typical basalt and may be similar to andesitic rocks on Earth, or silica glass.
+       </p>
+     </section>
+   </article>
+
+ </section>
+
+ <footer class="system-footer">
+  <p>
+    Copyright © N.A.S.A. (National Aeronautics and Space Administration)
+  </p>
+  <p>
+    Created by Alin Rosca © 2025
+  </p>
+</footer>
+
+<script>
+  function loadPlanet(planet) {
+    const iframe = document.getElementById("nasaIframe");
+    iframe.src = `https://eyes.nasa.gov/apps/solar-system/#/${planet}?embed=true`;
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    imageMapResize();
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" style="
+--g1: #b4a79e; 
+--g2: #dcd0b8;
+--g3: #d1a77f;
+--g4: #e3dadf;
+">
+<head>
+  <meta charset="UTF-8">
+  <title>Jupiter Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <base href="Pictures_solar_system/">
+  <link rel="icon" href="Icon_system_solar/jupiter.png" type="image/png">
+  <script src="https://unpkg.com/image-map-resizer@1.0.10/js/imageMapResizer.min.js">
+  </script>
+</head>
+<body>
+
+  <header class="aurora-input">
+    <h1>Explore JUPITER with NASA Eyes</h1>
+  </header>
+
+  <nav class="planet-nav">
+    <a href="../map_project.html" class="aurora-button">Solar System</a>
+    <a href="../sun.html" class="aurora-button">Sun</a>
+    <a href="../mercury.html" class="aurora-button">Mercury</a>
+    <a href="../venus.html" class="aurora-button">Venus</a>
+    <a href="../earth.html" class="aurora-button">Earth</a>
+    <a href="../mars.html" class="aurora-button">Mars</a>
+    <a href="../jupiter.html" class="aurora-button">Jupiter</a>
+    <a href="../saturn.html" class="aurora-button">Saturn</a>
+    <a href="../uranus.html" class="aurora-button">Uranus</a>
+    <a href="../neptune.html" class="aurora-button">Neptune</a>
+    <a href="../pluto.html" class="aurora-button">Pluto</a>
+  </nav>
+
+  <aside class="sidebar"> 
+    <iframe 
+    src="https://eyes.nasa.gov/apps/solar-system/#/jupiter"
+    allowfullscreen
+    id="nasaIframe"
+    >NASA no longer approves viewing in this format...</iframe>
+    <button onclick="loadPlanet('')" class="aurora-button">Solar System</button>
+    <button onclick="loadPlanet('sun')" class="aurora-button">Sun</button>
+    <button onclick="loadPlanet('mercury')" class="aurora-button">Mercury</button>
+    <button onclick="loadPlanet('venus')" class="aurora-button">Venus</button>
+    <button onclick="loadPlanet('earth')" class="aurora-button">Earth</button>
+    <button onclick="loadPlanet('mars')" class="aurora-button">Mars</button>
+    <button onclick="loadPlanet('jupiter')" class="aurora-button">Jupiter</button>
+    <button onclick="loadPlanet('saturn')" class="aurora-button">Saturn</button>
+    <button onclick="loadPlanet('uranus')" class="aurora-button">Uranus</button>
+    <button onclick="loadPlanet('neptune')" class="aurora-button">Neptun</button>
+    <button onclick="loadPlanet('134340_pluto')" class="aurora-button">Pluto</button>
+  </aside>
+
+  <hr class="aurora-label">
+
+  <section>
+    <article class="image-text-row">
+      <section>
+        <img src="jupiter_HD.png" alt="Jupiter was the first of the Sun's planets to form." usemap="#planetmap" style="width: 900px">
+        <map name="planetmap">
+          <area shape="circle" coords="100, 200, 50" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="215, 255, 15" alt="Venus" href="../venus.html">
+          <area shape="circle" coords="570, 270, 80" alt="Mars" href="../mars.html">
+          <area shape="circle" coords="530, 205, 215" alt="Saturn"href="../saturn.html">
+          <area shape="circle" coords="400, 100, 90" alt="Earth" href="../earth.html">
+        </map>
+      </section>
+      <section class="image-side-content">
+        <h2>
+          The Rotation of Jupiter
+        </h2>
+        <p>
+          Jupiter is the only planet whose barycentre with the Sun lies outside the volume of the Sun, though by 7% of the Sun's radius. The average distance between Jupiter and the Sun is 778 million km (5.20 AU) and it completes an orbit every 11.86 years.
+        </p>
+        <p>
+          This is approximately two-fifths the orbital period of Saturn, forming a near orbital resonance. The orbital plane of Jupiter is inclined 1.30° compared to Earth. Because the eccentricity of its orbit is 0.049, Jupiter is slightly over 75 million km nearer the Sun at perihelion than aphelion, which means that its orbit is nearly circular.
+        </p>
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section class="image-side-content">
+        <h2>About Jupiter</h2>
+        <p>
+          It is a gas giant with a mass more than 2.5 times that of all the other planets in the Solar System combined and slightly less than one-thousandth the mass of the Sun. 
+        </p>
+        <h3>Properties</h3>
+        <ul>
+          <li>Diameter: 139,820 km</li>
+          <li>Mass: ~318 times Earth</li>
+          <li>Temperature: ~-110°C (surface)</li>
+        </ul>
+      </section>
+      <section>
+        <img src="jupiter_diagram.svg.png" alt="Diagram of Jupiter with its interior, surface features, rings, and inner moons.">
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section>
+        <img src="solar_system.png" alt="Jupiter is the fifth planet from the Sun and the largest in the Solar System." usemap="#system-solar-map" style="width: 900px">
+        <map name="system-solar-map">
+          <area shape="circle" coords="315, 220, 75" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="160, 285, 20" alt="Mercury"href="../mercury.html">
+          <area shape="circle" coords="525, 190, 25" alt="Venus" href="../venus.html">
+          <area shape="circle" coords="204, 365, 30" alt="Earth" href="../earth.html"> 
+          <area shape="circle" coords="562, 102, 20" alt="Mars" href="../mars.html">
+          <area shape="circle" coords="503, 390, 52" alt="Jupiter"href="../jupiter.html">
+          <area shape="circle" coords="88, 224, 40" alt="Saturn"href="../saturn.html">
+          <area shape="circle" coords="234, 153, 20" alt="Uranus"href="../uranus.html">
+          <area shape="circle" coords="459, 70, 20" alt="Neptun"href="../neptun.html">
+          <area shape="circle" coords="357, 92, 10" alt="Pluto"href="../pluto.html">
+        </map>
+      </section>
+      <section class="image-side-content">
+        <h2>Characteristics</h2>
+        <p>
+          Jupiter was the first of the Sun's planets to form, and its inward migration during the primordial phase of the Solar System affected much of the formation history of the other planets. Jupiter's atmosphere consists of 76% hydrogen and 24% helium by mass, with a denser interior. 
+        </p>
+        <p>
+          It contains trace elements and compounds like carbon, oxygen, sulfur, neon, ammonia, water vapour, phosphine, hydrogen sulfide, and hydrocarbons. Jupiter's helium abundance is 80% of the Sun's, similar to Saturn's composition.
+        </p>
+        <p>
+          Jupiter is a gas giant, meaning its chemical composition is primarily hydrogen and helium. These materials are classified as gasses in planetary geology, a term that does not denote the state of matter. It is the largest planet in the Solar System.
+        </p>
+      </section>
+    </article>
+
+  </section>
+
+  <footer class="system-footer">
+    <p>
+      Copyright © N.A.S.A. (National Aeronautics and Space Administration)
+    </p>
+    <p>
+      Created by Alin Rosca © 2025
+    </p>
+  </footer>
+
+  <script>
+    function loadPlanet(planet) {
+      const iframe = document.getElementById("nasaIframe");
+      iframe.src = `https://eyes.nasa.gov/apps/solar-system/#/${planet}?embed=true`;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      imageMapResize();
+    });
+  </script>
+
+</body>
+</html>

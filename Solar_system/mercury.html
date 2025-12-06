@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" style="
+--g1: #ecd67e; 
+--g2: #d4bf65;
+--g3: #d4c99c;
+--g4: #5767b4;
+">
+<head>
+  <meta charset="UTF-8">
+  <title>Mercury Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <base href="Pictures_solar_system/">
+  <link rel="icon" href="Icon_system_solar/mercury.png" type="image/png">
+  <script src="https://unpkg.com/image-map-resizer@1.0.10/js/imageMapResizer.min.js">
+  </script>
+</head>
+<body>
+
+  <header class="aurora-input">
+    <h1>Explore MERCURY with NASA Eyes</h1>
+  </header>
+
+  <nav class="planet-nav">
+    <a href="../map_project.html" class="aurora-button">Solar System</a>
+    <a href="../sun.html" class="aurora-button">Sun</a>
+    <a href="../mercury.html" class="aurora-button">Mercury</a>
+    <a href="../venus.html" class="aurora-button">Venus</a>
+    <a href="../earth.html" class="aurora-button">Earth</a>
+    <a href="../mars.html" class="aurora-button">Mars</a>
+    <a href="../jupiter.html" class="aurora-button">Jupiter</a>
+    <a href="../saturn.html" class="aurora-button">Saturn</a>
+    <a href="../uranus.html" class="aurora-button">Uranus</a>
+    <a href="../neptune.html" class="aurora-button">Neptune</a>
+    <a href="../pluto.html" class="aurora-button">Pluto</a>
+  </nav>
+
+  <aside class="sidebar"> 
+    <iframe 
+    src="https://eyes.nasa.gov/apps/solar-system/#/mercury"
+    allowfullscreen
+    id="nasaIframe"
+    >NASA no longer approves viewing in this format...</iframe>
+    <button onclick="loadPlanet('')" class="aurora-button">Solar System</button>
+    <button onclick="loadPlanet('sun')" class="aurora-button">Sun</button>
+    <button onclick="loadPlanet('mercury')" class="aurora-button">Mercury</button>
+    <button onclick="loadPlanet('venus')" class="aurora-button">Venus</button>
+    <button onclick="loadPlanet('earth')" class="aurora-button">Earth</button>
+    <button onclick="loadPlanet('mars')" class="aurora-button">Mars</button>
+    <button onclick="loadPlanet('jupiter')" class="aurora-button">Jupiter</button>
+    <button onclick="loadPlanet('saturn')" class="aurora-button">Saturn</button>
+    <button onclick="loadPlanet('uranus')" class="aurora-button">Uranus</button>
+    <button onclick="loadPlanet('neptune')" class="aurora-button">Neptun</button>
+    <button onclick="loadPlanet('134340_pluto')" class="aurora-button">Pluto</button>
+  </aside>
+
+  <hr class="aurora-label">
+
+  <section>
+    <article class="image-text-row">
+      <section>
+        <img src="mercury-rotation.jpg" alt="The varying distance to the Sun leads to Mercury's surface" usemap="#planetmap" style="width: 900px">
+        <map name="planetmap">
+          <area shape="circle" coords="217, 90, 25" alt="Mercury" href="../mercury.html">
+          <area shape="circle" coords="495, 150, 85" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="115, 384, 80" alt="Earth" href="../earth.html">
+        </map>
+      </section>
+      <section class="image-side-content">
+        <h2>
+          The Rotation of Mercury
+        </h2>
+        <p>
+          Mercury has the most eccentric orbit of all the planets in the Solar System. Its eccentricity is 0.21 with its distance from the Sun ranging from 46,000,000 to 70,000,000 km (29,000,000 to 43,000,000 mi). It takes 87.969 Earth days to complete an orbit. 
+        </p>
+        <p>
+          Mercury spins slowly on its axis and completes one rotation every 59 Earth days. But when Mercury is moving fastest in its elliptical orbit around the Sun (and it is closest to the Sun), each rotation is not accompanied by sunrise and sunset like it is on most other planets. 
+        </p>
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section class="image-side-content">
+        <h2>About Mercury</h2>
+        <p>
+          Mercury is the smallest planet in our solar system and nearest to the Sun. It's only slightly larger than Earth's Moon. 
+        </p>
+        <p>
+          From the surface of Mercury, the Sun would appear more than three times as large as it does when viewed from Earth, and the sunlight would be as much as seven times brighter.
+        </p>
+        <h3>Properties</h3>
+        <ul>
+          <li>Diameter: ~4880 km</li>
+          <li>Mass: ~0.055 times Earth</li>
+          <li>Temperature:</li>
+          <ul>
+            <li>min: -180°C (surface)</li>
+            <li>max: 430°C (surface)</li>
+          </ul>
+        </ul>
+      </section>
+      <section>
+        <img src="sun1.jpg" alt="Mercury is so sensitive to the gravitational effect and activity of the Sun">
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section>
+        <img src="mercury_with_magnetic_field.svg.png" alt="Mercury's internal structure and magnetic field" usemap="#system-solar-map" style="width: 900px">
+      </section>
+      <section class="image-side-content">
+        <h2>Characteristics</h2>
+        <p>
+          Mercury appears to have a solid silicate crust and mantle overlying a solid, metallic outer core layer, a deeper liquid core layer, and a solid inner core. The composition of the iron-rich core remains uncertain, but it likely contains nickel, silicon and perhaps sulfur and carbon, plus trace amounts of other elements. The planet's density is the second highest in the Solar System at 5.427 g/cm<sup>3</sup>, only slightly less than Earth's density of 5.515 g/cm<sup>3</sup>.
+        </p>
+        <p>
+           If the effect of gravitational compression were to be factored out from both planets, the materials of which Mercury is made would be denser than those of Earth, with an uncompressed density of 5.3 g/cm<sup>3</sup> versus Earth's 4.4 g/cm<sup>3</sup>. Mercury is the second densest planet, after Earth. It has a large metallic core with a radius of about 1,289 miles (2,074 kilometers), about 85% of the planet's radius. 
+        </p>
+      </section>
+    </article>
+
+  </section>
+
+  <footer class="system-footer">
+    <p>
+      Copyright © N.A.S.A. (National Aeronautics and Space Administration)
+    </p>
+    <p>
+      Created by Alin Rosca © 2025
+    </p>
+  </footer>
+
+  <script>
+    function loadPlanet(planet) {
+      const iframe = document.getElementById("nasaIframe");
+      iframe.src = `https://eyes.nasa.gov/apps/solar-system/#/${planet}?embed=true`;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      imageMapResize();
+    });
+  </script>
+
+</body>
+</html>

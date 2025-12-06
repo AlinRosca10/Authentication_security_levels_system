@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" style="
+--g1: #ffffff; 
+--g2: #fff700;
+--g3: #ff9900;
+--g4: #ff0000;
+">
+<head>
+  <meta charset="UTF-8">
+  <title>Sun Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <base href="Pictures_solar_system/">
+  <link rel="icon" href="Icon_system_solar/sun.png" type="image/png">
+  <script src="https://unpkg.com/image-map-resizer@1.0.10/js/imageMapResizer.min.js">
+  </script>
+</head>
+<body>
+
+  <header class="aurora-input">
+    <h1>Explore SUN with NASA Eyes</h1>
+  </header>
+
+  <nav class="planet-nav">
+    <a href="../map_project.html" class="aurora-button">Solar System</a>
+    <a href="../sun.html" class="aurora-button">Sun</a>
+    <a href="../mercury.html" class="aurora-button">Mercury</a>
+    <a href="../venus.html" class="aurora-button">Venus</a>
+    <a href="../earth.html" class="aurora-button">Earth</a>
+    <a href="../mars.html" class="aurora-button">Mars</a>
+    <a href="../jupiter.html" class="aurora-button">Jupiter</a>
+    <a href="../saturn.html" class="aurora-button">Saturn</a>
+    <a href="../uranus.html" class="aurora-button">Uranus</a>
+    <a href="../neptune.html" class="aurora-button">Neptune</a>
+    <a href="../pluto.html" class="aurora-button">Pluto</a>
+  </nav>
+
+  <aside class="sidebar"> 
+    <iframe 
+    src="https://eyes.nasa.gov/apps/solar-system/#/sun"
+    allowfullscreen
+    id="nasaIframe"
+    >NASA no longer approves viewing in this format...</iframe>
+    <button onclick="loadPlanet('')" class="aurora-button">Solar System</button>
+    <button onclick="loadPlanet('sun')" class="aurora-button">Sun</button>
+    <button onclick="loadPlanet('mercury')" class="aurora-button">Mercury</button>
+    <button onclick="loadPlanet('venus')" class="aurora-button">Venus</button>
+    <button onclick="loadPlanet('earth')" class="aurora-button">Earth</button>
+    <button onclick="loadPlanet('mars')" class="aurora-button">Mars</button>
+    <button onclick="loadPlanet('jupiter')" class="aurora-button">Jupiter</button>
+    <button onclick="loadPlanet('saturn')" class="aurora-button">Saturn</button>
+    <button onclick="loadPlanet('uranus')" class="aurora-button">Uranus</button>
+    <button onclick="loadPlanet('neptune')" class="aurora-button">Neptun</button>
+    <button onclick="loadPlanet('134340_pluto')" class="aurora-button">Pluto</button>
+  </aside>
+
+  <hr class="aurora-label">
+
+  <section>
+    <article class="image-text-row">
+      <section>
+        <img src="jupiter_HD.png" alt="jupiter" usemap="#planetmap" style="width: 900px">
+        <map name="planetmap">
+          <area shape="circle" coords="100, 200, 50" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="215, 255, 15" alt="Venus" href="../venus.html">
+          <area shape="circle" coords="570, 270, 80" alt="Mars" href="../mars.html">
+          <area shape="circle" coords="530, 205, 215" alt="Saturn"href="../saturn.html">
+          <area shape="circle" coords="400, 100, 90" alt="Earth" href="../earth.html">
+        </map>
+      </section>
+      <section class="image-side-content">
+        <h2>
+          The Rotation of the Sun
+        </h2>
+        <p>
+          The Sun rotates faster at its equator than at its poles. This differential rotation is caused by convective motion due to heat transport and the Coriolis force due to the Sun's rotation. In a frame of reference defined by the stars, the rotational period is approximately 25.6 days at the equator and 33.5 days at the poles.
+        </p>
+        <p>
+          Viewed from Earth as it orbits the Sun, the apparent rotational period of the Sun at its equator is about 28 days. Viewed from a vantage point above its north pole, the Sun rotates counterclockwise around its axis of spin. A survey of solar analogues suggests the early Sun was rotating up to ten times faster than it does today.
+        </p>
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section class="image-side-content">
+        <h2>About the Sun</h2>
+        <p>
+          It is a massive, nearly perfect sphere of hot plasma, heated to incandescence article by nuclear fusion reactions in its core, radiating the energy from its surface mainly as visible light and infrared radiation with 10% at ultraviolet energies. 
+        </p>
+        <p>
+          It is by far the most important source of energy for life on Earth. The Sun has been an object of veneration in many cultures. It has been a central subject for astronomical research since antiquity.
+        </p>
+        <h3>Properties</h3>
+        <ul>
+          <li>Diameter: ~1.39 million km</li>
+          <li>Mass: ~330,000 times Earth</li>
+          <li>Temperature: ~5,500°C (surface)</li>
+        </ul>
+      </section>
+      <section>
+        <img src="sun1.jpg" alt="sun">
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section>
+        <img src="solar_system.png" alt="solar_system" usemap="#system-solar-map" style="width: 900px">
+        <map name="system-solar-map">
+          <area shape="circle" coords="315, 220, 75" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="160, 285, 20" alt="Mercury"href="../mercury.html">
+          <area shape="circle" coords="525, 190, 25" alt="Venus" href="../venus.html">
+          <area shape="circle" coords="204, 365, 30" alt="Earth" href="../earth.html"> 
+          <area shape="circle" coords="562, 102, 20" alt="Mars" href="../mars.html">
+          <area shape="circle" coords="503, 390, 52" alt="Jupiter"href="../jupiter.html">
+          <area shape="circle" coords="88, 224, 40" alt="Saturn"href="../saturn.html">
+          <area shape="circle" coords="234, 153, 20" alt="Uranus"href="../uranus.html">
+          <area shape="circle" coords="459, 70, 20" alt="Neptun"href="../neptun.html">
+          <area shape="circle" coords="357, 92, 10" alt="Pluto"href="../pluto.html">
+        </map>
+      </section>
+      <section class="image-side-content">
+        <h2>Characteristics</h2>
+        <p>
+          The Sun is a G-type main-sequence star (G2V), informally called a yellow dwarf, though its light is actually white. It formed approximately 4.6 billion years ago from the gravitational collapse of matter within a region of a large molecular cloud. 
+        </p>
+        <p>
+          Most of this matter gathered in the centre; the rest flattened into an orbiting disk that became the Solar System. The central mass became so hot and dense that it eventually initiated nuclear fusion in its core. Every second, the Sun's core fuses about 600 billion kilograms (kg) of hydrogen into helium and converts 4 billion kg of matter into energy.
+        </p>
+        <p>
+          The core of the Sun extends from the centre to about 20–25% of the solar radius.[60] It has a density of up to 150 g/cm<sup>3</sup> (about 150 times the density of water) and a temperature of close to 15.7 million kelvin (K). By contrast, the Sun's surface temperature is about 5800 K. 
+        </p>
+      </section>
+    </article>
+
+  </section>
+
+  <footer class="system-footer">
+    <p>
+      Copyright © N.A.S.A. (National Aeronautics and Space Administration)
+    </p>
+    <p>
+      Created by Alin Rosca © 2025
+    </p>
+  </footer>
+
+  <script>
+    function loadPlanet(planet) {
+      const iframe = document.getElementById("nasaIframe");
+      iframe.src = `https://eyes.nasa.gov/apps/solar-system/#/${planet}?embed=true`;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      imageMapResize();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" style="
+--g1: #afdbf5; 
+--g2: #93cdf1;
+--g3: #62aee7;
+--g4: #4296dc;
+">
+<head>
+  <meta charset="UTF-8">
+  <title>Uranus Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <base href="Pictures_solar_system/">
+  <link rel="icon" href="Icon_system_solar/uranus.png" type="image/png">
+  <script src="https://unpkg.com/image-map-resizer@1.0.10/js/imageMapResizer.min.js">
+  </script>
+</head>
+<body>
+
+  <header class="aurora-input">
+    <h1>Explore URANUS with NASA Eyes</h1>
+  </header>
+
+  <nav class="planet-nav">
+    <a href="../map_project.html" class="aurora-button">Solar System</a>
+    <a href="../sun.html" class="aurora-button">Sun</a>
+    <a href="../mercury.html" class="aurora-button">Mercury</a>
+    <a href="../venus.html" class="aurora-button">Venus</a>
+    <a href="../earth.html" class="aurora-button">Earth</a>
+    <a href="../mars.html" class="aurora-button">Mars</a>
+    <a href="../jupiter.html" class="aurora-button">Jupiter</a>
+    <a href="../saturn.html" class="aurora-button">Saturn</a>
+    <a href="../uranus.html" class="aurora-button">Uranus</a>
+    <a href="../neptune.html" class="aurora-button">Neptune</a>
+    <a href="../pluto.html" class="aurora-button">Pluto</a>
+  </nav>
+
+  <aside class="sidebar"> 
+    <iframe 
+    src="https://eyes.nasa.gov/apps/solar-system/#/uranus"
+    allowfullscreen
+    id="nasaIframe"
+    >NASA no longer approves viewing in this format...</iframe>
+    <button onclick="loadPlanet('')" class="aurora-button">Solar System</button>
+    <button onclick="loadPlanet('sun')" class="aurora-button">Sun</button>
+    <button onclick="loadPlanet('mercury')" class="aurora-button">Mercury</button>
+    <button onclick="loadPlanet('venus')" class="aurora-button">Venus</button>
+    <button onclick="loadPlanet('earth')" class="aurora-button">Earth</button>
+    <button onclick="loadPlanet('mars')" class="aurora-button">Mars</button>
+    <button onclick="loadPlanet('jupiter')" class="aurora-button">Jupiter</button>
+    <button onclick="loadPlanet('saturn')" class="aurora-button">Saturn</button>
+    <button onclick="loadPlanet('uranus')" class="aurora-button">Uranus</button>
+    <button onclick="loadPlanet('neptune')" class="aurora-button">Neptun</button>
+    <button onclick="loadPlanet('134340_pluto')" class="aurora-button">Pluto</button>
+  </aside>
+
+  <hr class="aurora-label">
+
+  <section>
+    <article class="image-text-row">
+      <section>
+        <img src="uranus_orientation_1985-2030.gif" alt="Simulated Earth view of Uranus from 1986 to 2030, from southern summer solstice in 1986 to equinox in 2007." style="width: 900px">
+      </section>
+      <section class="image-side-content">
+        <h2>
+          The Rotation of Uranus
+        </h2>
+        <p>
+          Uranus orbits the Sun once every 84 years. Its average distance from the Sun is roughly 20 AU (3 billion km; 2 billion mi). The difference between its minimum and maximum distance from the Sun is 1.8 AU, larger than that of any other planet, though not as large as that of dwarf planet Pluto. 
+        </p>
+        <p>
+          The intensity of sunlight varies inversely with the square of the distance—on Uranus (at about 20 times the distance from the Sun compared to Earth), it is about 1/400 the intensity of light on Earth. The rotational period of the interior of Uranus is 17 hours, 14 minutes, and 52 seconds which was determined by tracking the rotational motion of Uranus's aurorae.
+        </p>
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section class="image-side-content">
+        <h2>About Uranus</h2>
+        <p>
+          Uranus's mass is roughly 14.5 times that of Earth, making it the least massive of the giant planets. Its diameter is slightly larger than Neptune's at roughly four times that of Earth. A resulting density of 1.27 g/cm<sup>3</sup> makes Uranus the second least dense planet, after Saturn.
+        </p>
+        <h3>Properties</h3>
+        <ul>
+          <li>Diameter: ~51,118 km</li>
+          <li>Mass: ~14.536 times Earth</li>
+          <li>Temperature: ~-195°C (surface)</li>
+        </ul>
+      </section>
+      <section>
+        <img src="uranus_diagram.svg.png" alt="Diagram of the interior of Uranus, listing each layer's composition">
+      </section>
+    </article>
+
+    <article class="image-text-row">
+      <section>
+        <img src="solar_system.png" alt="solar_system" usemap="#system-solar-map" style="width: 900px">
+        <map name="system-solar-map">
+          <area shape="circle" coords="315, 220, 75" alt="Sun" href="../sun.html">
+          <area shape="circle" coords="160, 285, 20" alt="Mercury"href="../mercury.html">
+          <area shape="circle" coords="525, 190, 25" alt="Venus" href="../venus.html">
+          <area shape="circle" coords="204, 365, 30" alt="Earth" href="../earth.html"> 
+          <area shape="circle" coords="562, 102, 20" alt="Mars" href="../mars.html">
+          <area shape="circle" coords="503, 390, 52" alt="Jupiter"href="../jupiter.html">
+          <area shape="circle" coords="88, 224, 40" alt="Saturn"href="../saturn.html">
+          <area shape="circle" coords="234, 153, 20" alt="Uranus"href="../uranus.html">
+          <area shape="circle" coords="459, 70, 20" alt="Neptun"href="../neptun.html">
+          <area shape="circle" coords="357, 92, 10" alt="Pluto"href="../pluto.html">
+        </map>
+      </section>
+      <section class="image-side-content">
+        <h2>Characteristics</h2>
+        <p>
+          The composition of Uranus's atmosphere is different from its bulk, consisting mainly of molecular hydrogen and helium. The helium molar fraction, i.e. the number of helium atoms per molecule of gas, is 0.15±0.03 in the upper troposphere, which corresponds to a mass fraction 0.26±0.05. 
+        </p>
+        <p>
+          This value is close to the protosolar helium mass fraction of 0.275±0.01, indicating that helium has not settled in its centre as it has in the gas giants. The third-most-abundant component of Uranus's atmosphere is methane (CH4). 
+        </p>
+        <p>
+          Methane has prominent absorption bands in the visible and near-infrared (IR), making Uranus aquamarine or cyan in colour. Methane molecules account for 2.3% of the atmosphere by molar fraction below the methane cloud deck at the pressure level of 1.3 bar (130 kPa).
+        </p>
+      </section>
+    </article>
+
+  </section>
+
+  <footer class="system-footer">
+    <p>
+      Copyright © N.A.S.A. (National Aeronautics and Space Administration)
+    </p>
+    <p>
+      Created by Alin Rosca © 2025
+    </p>
+  </footer>
+
+  <script>
+    function loadPlanet(planet) {
+      const iframe = document.getElementById("nasaIframe");
+      iframe.src = `https://eyes.nasa.gov/apps/solar-system/#/${planet}?embed=true`;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      imageMapResize();
+    });
+  </script>
+
+</body>
+</html>
